@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Personal library database & cached posters
+data/library.json
+data/overrides.json
+data/watched.json
+data/posters/*
+!data/posters/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

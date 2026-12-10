@@ -1,0 +1,2 @@
+# Media Explorer runs entirely on the Python 3 standard library (Python 3.8+).
+# No third-party pip packages are required.

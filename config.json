@@ -1,0 +1,11 @@
+{
+  "folders": [],
+  "tmdb_api_key": "86da9c7ecba5564f49da0f8e48d89823",
+  "justwatch_api_key": "3fd2be6f0c70a2a598f084ddfb75487c",
+  "omdb_api_key": "",
+  "watchmode_api_key": "",
+  "watch_region": "US",
+  "default_player": "auto",
+  "custom_players": [],
+  "discord_client_id": "1573024157132652544"
+}
